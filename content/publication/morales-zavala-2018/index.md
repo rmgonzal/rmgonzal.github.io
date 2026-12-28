@@ -4,7 +4,7 @@ title: Functionalization of stable fluorescent nanodiamonds towards reliable det
 authors:
 - Francisco Morales-Zavala
 - Nathalie Casanova-Morales
-- Raúl B. Gonzalez
+- admin
 - América Chandía-Cristi
 - Lisbell D. Estrada
 - Ignacio Alvizú
@@ -21,12 +21,8 @@ authors:
 - Marcelo J. Kogan
 - Jerónimo R. Maze
 date: '2018-08-01'
-publishDate: '2026-05-13T08:13:56.395754Z'
 publication_types:
 - article-journal
-publication: '*Journal of Nanobiotechnology*'
+publication: '*Journal of Nanobiotechnology* 16 (1), 60'
 doi: 10.1186/s12951-018-0385-7
-links:
-- name: URL
-  url: http://dx.doi.org/10.1186/s12951-018-0385-7
 ---
