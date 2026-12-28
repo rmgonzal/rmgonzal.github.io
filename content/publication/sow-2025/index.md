@@ -34,4 +34,8 @@ publication_types:
 - article-journal
 publication: '*Advanced Science* 12 (45), e11670'
 doi: 10.1002/advs.202511670
+summary: 'Optimized nanodiamonds and a robust NV sensing protocol measure temperature inside living macrophages with about 100 mK precision. No significant heating appears on metabolic stimulation, and earlier reported shifts are traced to surface electric fields rather than temperature.'
+image:
+  caption: 'Figure 1 from Sow *et al.*, *Advanced Science* 12, e11670 (2025), CC BY 4.0.'
+  preview_only: false
 ---

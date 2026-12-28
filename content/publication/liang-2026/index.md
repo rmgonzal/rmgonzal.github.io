@@ -34,4 +34,8 @@ featured: true
 links:
   - name: ChemRxiv
     url: 'https://doi.org/10.26434/chemrxiv-2025-hw77d'
+summary: 'A one-step, catalyst-free high-pressure high-temperature route turns a molecular nanographene into uniform 3–4 nm nanodiamonds at milligram scale. Silicon- and germanium-vacancy colour centres can be built in during synthesis, without ion implantation.'
+image:
+  caption: 'Figure 1 from Liang *et al.*, *Nature* 655, 102–108 (2026), CC BY 4.0.'
+  preview_only: false
 ---
