@@ -10,7 +10,7 @@ authors:
 - Rémi Blinder
 - Soumen Mandal
 - Fabien Clivaz
-- Raúl B. Gonzalez
+- admin
 - Daniel Tews
 - Christian Laube
 - Wolfgang Knolle
@@ -29,12 +29,9 @@ authors:
 - Steffen Stenger
 - Fedor Jelezko
 date: '2025-09-01'
-publishDate: '2026-05-13T08:13:56.322084Z'
+featured: true
 publication_types:
 - article-journal
-publication: '*Advanced Science*'
+publication: '*Advanced Science* 12 (45), e11670'
 doi: 10.1002/advs.202511670
-links:
-- name: URL
-  url: http://dx.doi.org/10.1002/advs.202511670
 ---

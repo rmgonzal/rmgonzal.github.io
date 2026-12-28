@@ -6,17 +6,13 @@ authors:
 - Jesús Moreno-Meseguer
 - Mariusz Mrózek
 - Adam Wojciechowski
-- Raúl González Brouwer
+- admin
 - Priya Balasubramanian
 - Fedor Jelezko
 - Javier Prior
 date: '2026-02-01'
-publishDate: '2026-05-13T08:13:56.302018Z'
 publication_types:
 - article-journal
-publication: '*Journal of Applied Physics*'
+publication: '*Journal of Applied Physics* 139 (5)'
 doi: 10.1063/5.0293773
-links:
-- name: URL
-  url: http://dx.doi.org/10.1063/5.0293773
 ---

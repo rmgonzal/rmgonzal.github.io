@@ -8,7 +8,7 @@ authors:
 - Priyadharshini Balasubramanian
 - Maabur Sow
 - Carla Volkert
-- Raul Gonzalez Brouwer
+- admin
 - Ingo Lieberwirth
 - Robert Graf
 - Fedor Jelezko
@@ -16,12 +16,8 @@ authors:
 - Yingke Wu
 - Tanja Weil
 date: '2024-03-01'
-publishDate: '2026-05-13T08:13:56.353796Z'
 publication_types:
 - article-journal
-publication: '*Journal of the American Chemical Society*'
+publication: '*Journal of the American Chemical Society* 146 (11), 7222–7232'
 doi: 10.1021/jacs.3c07720
-links:
-- name: URL
-  url: http://dx.doi.org/10.1021/jacs.3c07720
 ---
