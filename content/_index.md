@@ -61,10 +61,32 @@ sections:
     content:
       title: Talks and Presentations
       text: |-
-        - **Nano-MRI using single spins in diamond** — APS March Meeting 2023, Las Vegas, USA
-        - **Diffusion restricted nano-NMR using nitrogen vacancy centers in diamond** (co-author) — APS March Meeting 2023, Las Vegas, USA
-        - **Nanoscale temperature and surface potential sensing inside living cells** (co-author) — Biophysical Society Annual Meeting 2024, Philadelphia, USA
-        - **Single-particle T1 relaxation measurements on diffusing nanodiamonds for intracellular reactive oxygen species detection** (co-author) — Biophysical Society Annual Meeting 2022, San Francisco, USA
+        - **Quantum gradiometry using single spin in diamond** — Beijing Academy of Quantum Information Sciences (BAQIS), China (Oct 2026)
+        - **QCIRCLE meeting** — ARQUIMEA, Santa Cruz de Tenerife, Spain (Apr 2026)
+        - **Many-body dynamics in a dipolar spin ensemble** — University of Murcia, Prof. Javier Prior's group, Spain (Nov 2025)
+        - **Towards nanoscale MRI using single spins in diamond** — Hatano–Iwasaki Group, Institute of Science Tokyo, Japan (May 2025)
+        - **Observation of period doubling in a strongly driven single spin system in diamond** — APS March Meeting, Anaheim, USA (Mar 2025)
+        - **Quantum sensing with spins in diamond** — Quantum Engineering Group, Prof. Paola Cappellaro, MIT, USA (Mar 2025)
+        - **Observation of period doubling in a strongly driven single spin system in diamond** — Prof. Norman Y. Yao's group, Harvard University, USA (Mar 2025)
+        - **Towards nanoscale MRI using single spins in diamond** — Prof. Amir Yacoby's group, Harvard University, USA (Mar 2025)
+        - **Towards nanoscale MRI using single spins in diamond** — HyperQ workshop meeting (Feb 2025)
+        - **Observation of period doubling in a strongly driven single spin system in diamond** — Prof. Jerónimo R. Maze's group, Pontificia Universidad Católica de Chile (Dec 2024)
+        - **Towards nano-MRI using single spins in diamond: confined liquid NMR** — Physikalisch-Technische Bundesanstalt (PTB), research visit, Germany (2023)
+        - **Nano-MRI using single spins in diamond** — APS March Meeting, Las Vegas, USA (Mar 2023)
+
+        #### Conferences and schools
+
+        - 18th International Conference on New Diamond and Nano Carbons (NDNC), Beppu, Japan (2025)
+        - APS March Meeting, Anaheim, USA (2025)
+        - Quantum Optics X, Puerto Varas, Chile (2024)
+        - Hasselt Diamond Workshop 2024 – SBDD XXVIII, Belgium (2024)
+        - GRC Frontiers of Sensing in the Quantum Regime with Atomic, Solid-State and Photonic Systems, Switzerland (2023)
+        - QPhoton Networking Conference, Ulm, Germany (2023)
+        - APS March Meeting, Las Vegas, USA (2023)
+        - NanoMRI 7, ICFO, Barcelona, Spain (2022)
+        - MLQ2021, Machine Learning for Quantum, online (2021)
+        - ICTP-SAIFR School on Interaction of Light with Cold Atoms, São Paulo, Brazil (2019)
+        - QUOST Conference on Quantum Optics and Solid State Physics, poster presentation (2017)
     design:
       columns: '1'
 ---
