@@ -31,7 +31,7 @@ sections:
       title: 'My Research'
       subtitle: ''
       text: |-
-        I use nitrogen-vacancy (NV) centers in diamond as quantum sensors. My work focuses on three directions:
+        My current areas of interest include using NV centers in diamond for applications in quantum information and high-precision measurements, with potential applications in biology, quantum information and material science. My work focuses on three directions:
 
         **Nanoscale MRI with single spins.** Imaging and spectroscopy of nuclear spins at the nanoscale with a single NV center, including scanned magnetic tips and NMR of confined liquids.
 
