@@ -23,15 +23,12 @@ organizations:
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
-  - icon: at-symbol
-    url: 'mailto:your-email@example.com'
-    label: E-mail Me
   - icon: brands/github
     url: http://github.com/rmgonzal
   - icon: brands/linkedin
     url: http://www.linkedin.com/in/raul-gonzalez-brouwer-983ba889/
   - icon: academicons/google-scholar
-    url: http://scholar.google.com/citations?user=rzFrvVEAAAAJ&hl=es&authuser=2
+    url: https://scholar.google.com/citations?user=rzFrvVEAAAAJ
   - icon: academicons/orcid
     url: https://orcid.org/0000-0002-3507-120X
 
@@ -41,51 +38,24 @@ interests:
   - Experimental Control and Automation
 
 education:
-  - area: Ph.D Physics
+  - area: Ph.D. Physics
     institution: Ulm University
-    date_start: 2022-11-01
-    date_end: 2025-05-31
+    date_start: 2020-11-01
+    date_end: ''
     summary: |
-    button:
-      text: 'Read Thesis'
-      url: 'http://example.com'
       
   - area: M.Sc. Physics
-    institution: Pontificia Universidad Católica of Chile 
+    institution: Pontificia Universidad Católica de Chile
     date_start: 2015-03-01
     date_end: 2018-07-01
     summary: |
     
   - area: B.Sc. Physics
-    institution: Pontificia Universidad Católica of Chile 
+    institution: Pontificia Universidad Católica de Chile
     date_start: 2009-07-30
     date_end: 2014-12-01
     summary: |
       
-work:
-  - position: Director of Cloud Infrastructure
-    company_name: GenCoin
-    company_url: ''
-    company_logo: ''
-    date_start: 2021-01-01
-    date_end: ''
-    summary: |2-
-      Responsibilities include:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - position: Backend Software Engineer
-    company_name: X
-    company_url: ''
-    company_logo: ''
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      Responsibilities include:
-      - Migrated infrastructure to a new data center
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
 skills:
@@ -136,6 +106,6 @@ awards:
 
 ## About Me
 
-Welcome! I'm a PhD student in **Experimental Quantum Physics** currently working at the [Institute for Quantum Optics](http://www.uni-ulm.de/nawi/institut-fuer-quantenoptik/) at Ulm University. I completed my undergraduate studies at [Pontificia Universidad Católica de Chile](http://www.uc.cl/en) under the supervision of [Dr. Jeronimo Maze](http://scholar.google.com/citations?user=ti5gVjIAAAAJ&hl=en), during this period I developed a strong interest in quantum sensing using color centers in diamond, which led me to Ulm University to pursue my graduate studies under the supervision of [Dr. Prof. Fedor Jelezko](http://scholar.google.com/citations?user=Kx8alO4AAAAJ&hl=en).
+Welcome! I'm a PhD student in **Experimental Quantum Physics** currently working at the [Institute for Quantum Optics](http://www.uni-ulm.de/nawi/institut-fuer-quantenoptik/) at Ulm University. I completed my undergraduate and master's studies at [Pontificia Universidad Católica de Chile](http://www.uc.cl/en) under the supervision of [Dr. Jeronimo Maze](http://scholar.google.com/citations?user=ti5gVjIAAAAJ&hl=en), during this period I developed a strong interest in quantum sensing using color centers in diamond, which led me to Ulm University to pursue my graduate studies under the supervision of [Prof. Fedor Jelezko](http://scholar.google.com/citations?user=Kx8alO4AAAAJ&hl=en).
 
 I was born in The Hague, Netherlands, and grew up in Santiago, Chile. In my free time, I enjoy traveling, playing and listening to music, and biking. I also enjoy watching movies and documentaries.

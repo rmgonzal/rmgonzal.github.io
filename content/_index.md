@@ -31,8 +31,14 @@ sections:
       title: 'My Research'
       subtitle: ''
       text: |-
-        My current areas of interest include using NV centers in diamonds for applications in quantum information and high-precision measurements, with potential applications in biology, quantum information and material science.
-        
+        I use nitrogen-vacancy (NV) centers in diamond as quantum sensors. My work focuses on three directions:
+
+        **Nanoscale MRI with single spins.** Imaging and spectroscopy of nuclear spins at the nanoscale with a single NV center, including scanned magnetic tips and NMR of confined liquids.
+
+        **Quantum sensing in biology.** Nanodiamond sensors inside living cells, for [millikelvin nanothermometry](/publication/sow-2025/) and [detection of radicals](/publication/lu-2024/), and new [nanodiamond materials](/publication/liang-2026/) with built-in colour centers.
+
+        **Driven and many-body spin dynamics.** Strongly driven single spins, such as [period doubling](/publication/deshmukh-2026/), and dynamics of interacting dipolar spin ensembles for robust sensing.
+
     design:
       columns: '1'
   - block: collection
@@ -48,8 +54,10 @@ sections:
       columns: 2
   - block: collection
     content:
-      title: Recent Publications
+      title: All Publications
       text: ""
+      # 0 = show all publications
+      count: 0
       filters:
         folders:
           - publication
