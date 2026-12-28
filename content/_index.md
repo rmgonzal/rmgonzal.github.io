@@ -31,13 +31,15 @@ sections:
       title: 'My Research'
       subtitle: ''
       text: |-
-        My current areas of interest include using NV centers in diamond for applications in quantum information and high-precision measurements, with potential applications in biology, quantum information and material science. My work goes from imaging with a single spin to sensing with interacting spin ensembles:
+        I use tiny defects in diamond, called NV centers, as very sensitive sensors of magnetic fields and temperature, with applications in biology, quantum technology and materials science.
 
-        **Nanoscale MRI with a single spin.** With a magnetically coated scanning probe, I image strong magnetic field gradients around a single NV center and locate it relative to the tip with nanometer precision, a step toward magnetic resonance imaging of single molecules with commercial magnetic tips.
+        **Imaging at the nanoscale.** Mapping magnetic fields around a single NV center with nanometer precision, a step toward MRI of single molecules.
 
-        **Driven and many-body spin dynamics.** A single NV spin driven strongly near its level anticrossing shows [period doubling and higher multiplicities](/publication/deshmukh-2026/), described by Floquet theory. In dense NV ensembles, dipolar NV–NV interactions stabilize a period-doubled, time-crystalline response, and interaction-robust decoupling sequences extend coherence and improve AC-field sensitivity.
+        **Interacting quantum spins.** Driven NV spins can respond at [half the driving rate](/publication/deshmukh-2026/), and in dense groups their interactions keep this rhythm stable, a so-called time crystal.
 
-        **Nanodiamonds for biology and materials.** [Molecular nanodiamonds](/publication/liang-2026/) made at high pressure and temperature, with site-controlled silicon- and germanium-vacancy centers, and nanodiamond sensors inside living cells for [millikelvin nanothermometry](/publication/sow-2025/) and [detection of radicals](/publication/lu-2024/).
+        **Diamond sensors for biology.** Nanodiamonds that measure [temperature inside living cells](/publication/sow-2025/) and [detect radicals](/publication/lu-2024/), and new [molecular nanodiamonds](/publication/liang-2026/).
+
+        **Quantum control and automation.** Software that runs experiments automatically and controls quantum spins precisely with laser and microwave pulses.
 
     design:
       columns: '1'
