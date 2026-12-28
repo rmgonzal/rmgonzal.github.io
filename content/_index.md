@@ -97,4 +97,11 @@ sections:
         - QUOST Conference on Quantum Optics and Solid State Physics, poster presentation (2017)
     design:
       columns: '1'
+  - block: contact-form
+    id: contact
+    content:
+      title: Contact
+      text: 'Interested in collaborating or have a question? Send me a message.'
+      # Paste your Formspree form ID here (the code after formspree.io/f/). Empty = section hidden.
+      formspree_id: ''
 ---
