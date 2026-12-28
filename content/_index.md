@@ -103,5 +103,5 @@ sections:
       title: Contact
       text: 'Interested in collaborating or have a question? Send me a message.'
       # Paste your Formspree form ID here (the code after formspree.io/f/). Empty = section hidden.
-      formspree_id: ''
+      formspree_id: 'xzegorrr'
 ---
