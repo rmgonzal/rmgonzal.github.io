@@ -9,11 +9,15 @@ authors:
 - Viatcheslav N. Agafonov
 - Cécile Autret
 - Priyadharshini Balasubramanian
-- admin
+- Raúl Gonzalez Brouwer
 - Fedor Jelezko
 date: '2021-12-01'
+publishDate: '2026-05-13T08:13:56.375651Z'
 publication_types:
 - article-journal
-publication: '*The Journal of Physical Chemistry C* 125 (50), 27647–27653'
+publication: '*The Journal of Physical Chemistry C*'
 doi: 10.1021/acs.jpcc.1c08283
+links:
+- name: URL
+  url: http://dx.doi.org/10.1021/acs.jpcc.1c08283
 ---
