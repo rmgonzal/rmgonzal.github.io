@@ -31,13 +31,13 @@ sections:
       title: 'My Research'
       subtitle: ''
       text: |-
-        My current areas of interest include using NV centers in diamond for applications in quantum information and high-precision measurements, with potential applications in biology, quantum information and material science. My work focuses on three directions:
+        My current areas of interest include using NV centers in diamond for applications in quantum information and high-precision measurements, with potential applications in biology, quantum information and material science. My work goes from imaging with a single spin to sensing with interacting spin ensembles:
 
-        **Nanoscale MRI with single spins.** Imaging and spectroscopy of nuclear spins at the nanoscale with a single NV center, including scanned magnetic tips and NMR of confined liquids.
+        **Nanoscale MRI with a single spin.** With a magnetically coated scanning probe, I image strong magnetic field gradients around a single NV center and locate it relative to the tip with nanometer precision, a step toward magnetic resonance imaging of single molecules with commercial magnetic tips.
 
-        **Quantum sensing in biology.** Nanodiamond sensors inside living cells, for [millikelvin nanothermometry](/publication/sow-2025/) and [detection of radicals](/publication/lu-2024/), and new [nanodiamond materials](/publication/liang-2026/) with built-in colour centers.
+        **Driven and many-body spin dynamics.** A single NV spin driven strongly near its level anticrossing shows [period doubling and higher multiplicities](/publication/deshmukh-2026/), described by Floquet theory. In dense NV ensembles, dipolar NV–NV interactions stabilize a period-doubled, time-crystalline response, and interaction-robust decoupling sequences extend coherence and improve AC-field sensitivity.
 
-        **Driven and many-body spin dynamics.** Strongly driven single spins, such as [period doubling](/publication/deshmukh-2026/), and dynamics of interacting dipolar spin ensembles for robust sensing.
+        **Nanodiamonds for biology and materials.** [Molecular nanodiamonds](/publication/liang-2026/) made at high pressure and temperature, with site-controlled silicon- and germanium-vacancy centers, and nanodiamond sensors inside living cells for [millikelvin nanothermometry](/publication/sow-2025/) and [detection of radicals](/publication/lu-2024/).
 
     design:
       columns: '1'
