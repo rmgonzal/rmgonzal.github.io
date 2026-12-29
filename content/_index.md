@@ -31,7 +31,7 @@ sections:
       title: 'My Research'
       subtitle: ''
       text: |-
-        I use tiny defects in diamond, called NV centers, as very sensitive sensors of magnetic fields and temperature, with applications in biology, quantum technology and materials science.
+        I work with color centers, tiny light-emitting defects in diamond such as the nitrogen-vacancy (NV) center. Their electron spins are qubits that can be controlled and read out with light, and they make very sensitive sensors of magnetic fields and temperature, with applications in biology, quantum technology and materials science.
 
         **Imaging at the nanoscale.** Mapping magnetic fields around a single NV center with nanometer precision, a step toward MRI of single molecules.
 
@@ -42,6 +42,21 @@ sections:
         **Quantum control and automation.** Software that runs experiments automatically and controls quantum spins precisely with laser and microwave pulses.
 
     design:
+      columns: '1'
+  - block: collection
+    id: news
+    content:
+      title: Recent News
+      count: 4
+      filters:
+        folders:
+          - news
+      archive:
+        enable: true
+        text: All news
+        link: /news/
+    design:
+      view: date-title-summary
       columns: '1'
   - block: collection
     id: papers

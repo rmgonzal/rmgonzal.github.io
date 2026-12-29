@@ -10,7 +10,7 @@ authors:
 - Priya Balasubramanian
 - Fedor Jelezko
 - Javier Prior
-date: '2026-02-01'
+date: '2026-02-05'
 publication_types:
 - article-journal
 publication: '*Journal of Applied Physics* 139 (5)'

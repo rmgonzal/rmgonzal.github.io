@@ -3,6 +3,9 @@ main:
   - name: Home
     url: /
     weight: 10
+  - name: News
+    url: /news/
+    weight: 15
   - name: Publications
     url: /#papers
     weight: 20

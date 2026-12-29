@@ -7,7 +7,7 @@ authors:
   - Fedor Jelezko
   - Ressa S. Said
   - Joachim Ankerhold
-date: '2026-01-01'
+date: '2026-07-21'
 publication_types: ['article-journal']
 publication: '*Physical Review Research* 8, L032011'
 doi: '10.1103/wj1t-vk39'
