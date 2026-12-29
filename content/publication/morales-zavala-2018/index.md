@@ -25,4 +25,9 @@ publication_types:
 - article-journal
 publication: '*Journal of Nanobiotechnology* 16 (1), 60'
 doi: 10.1186/s12951-018-0385-7
+featured: true
+summary: 'Glowing nanodiamonds are coated so they attach to the protein linked to Alzheimer''s disease, making them a stable marker for detecting it.'
+image:
+  caption: 'Figure 1 from Morales-Zavala *et al.*, *Journal of Nanobiotechnology* 16, 60 (2018), CC BY 4.0.'
+  preview_only: false
 ---

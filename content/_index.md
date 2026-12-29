@@ -47,6 +47,8 @@ sections:
     id: papers
     content:
       title: Featured Publications
+      # 0 = show all featured publications
+      count: 0
       filters:
         folders:
           - publication

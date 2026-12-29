@@ -20,4 +20,9 @@ publication_types:
 - article-journal
 publication: '*Journal of the American Chemical Society* 146 (11), 7222–7232'
 doi: 10.1021/jacs.3c07720
+featured: true
+summary: 'Diamond nanosensors placed inside living cells detect short-lived radicals as cells form eumelanin, the pigment in skin and hair.'
+image:
+  caption: 'Figure 1 from Lu *et al.*, *Journal of the American Chemical Society* 146, 7222 (2024), CC BY 4.0.'
+  preview_only: false
 ---

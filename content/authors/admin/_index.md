@@ -38,7 +38,7 @@ interests:
   - Experimental Control and Automation
 
 education:
-  - area: Ph.D. Physics (thesis submitted)
+  - area: Ph.D. Physics
     institution: Ulm University
     date_start: 2020-11-01
     date_end: ''
@@ -106,6 +106,6 @@ awards:
 
 ## About Me
 
-Welcome! I'm a researcher in **Experimental Quantum Physics** at the [Institute for Quantum Optics](http://www.uni-ulm.de/nawi/institut-fuer-quantenoptik/) at Ulm University. I completed my undergraduate and master's studies at [Pontificia Universidad Católica de Chile](http://www.uc.cl/en) under the supervision of [Dr. Jeronimo Maze](http://scholar.google.com/citations?user=ti5gVjIAAAAJ&hl=en), during this period I developed a strong interest in quantum sensing using color centers in diamond, which led me to Ulm University for my PhD under the supervision of [Prof. Fedor Jelezko](http://scholar.google.com/citations?user=Kx8alO4AAAAJ&hl=en). I have recently submitted my thesis and now continue at Ulm as a researcher.
+Welcome! I'm a researcher in **Experimental Quantum Physics** at the [Institute for Quantum Optics](http://www.uni-ulm.de/nawi/institut-fuer-quantenoptik/) at Ulm University. I completed my undergraduate and master's studies at [Pontificia Universidad Católica de Chile](http://www.uc.cl/en) under the supervision of [Dr. Jeronimo Maze](http://scholar.google.com/citations?user=ti5gVjIAAAAJ&hl=en), during this period I developed a strong interest in quantum sensing using color centers in diamond, which led me to Ulm University, where I did my PhD under the supervision of [Prof. Fedor Jelezko](http://scholar.google.com/citations?user=Kx8alO4AAAAJ&hl=en). I now continue at Ulm as a researcher.
 
 I was born in The Hague, Netherlands, and grew up in Santiago, Chile. In my free time, I enjoy traveling, playing and listening to music, and biking. I also enjoy watching movies and documentaries.
