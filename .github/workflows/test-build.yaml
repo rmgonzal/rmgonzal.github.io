@@ -1,0 +1,38 @@
+# Builds the site WITHOUT publishing it. Runs on pushes to the "test-build" branch.
+# Download the result from the run page (artifact "site-preview"); it expects to be
+# served at http://localhost:8123/
+name: Test build (no publish)
+
+on:
+  push:
+    branches: ["test-build"]
+
+permissions:
+  contents: read
+
+env:
+  WC_HUGO_VERSION: '0.126.3'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+    - name: Setup Hugo
+      uses: peaceiris/actions-hugo@v2
+      with:
+        hugo-version: ${{ env.WC_HUGO_VERSION }}
+        extended: true
+    - name: Build with Hugo
+      env:
+        HUGO_ENVIRONMENT: production
+      run: hugo --minify --baseURL "http://localhost:8123/"
+    - name: Generate Pagefind search index
+      run: npx pagefind --site "public"
+    - uses: actions/upload-artifact@v4
+      with:
+        name: site-preview
+        path: ./public
+        retention-days: 7
